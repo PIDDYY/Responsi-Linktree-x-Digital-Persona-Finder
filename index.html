@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Persona & Linktree - Sidiq Umaro</title>
+    <link rel="stylesheet" href="style.css">
+        <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/ae75786385.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+    <div class="main">
+        <div class="container">
+            
+            <section class="pesona">
+                <h2>Digital Persona Finder</h2>
+                <div class="form-container">
+                    <div class="input">
+                        <label for="userName">Nama Lengkap</label>
+                        <input type="text" id="userName" placeholder="Contoh: Rofid Fadhil">
+                    </div>
+                    
+                    <div class="input">
+                        <label for="userHobby">Hobi Utama</label>
+                        <input type="text" id="userHobby" placeholder="Contoh: Football, Coding">
+                    </div>
+                    
+                    <div class="input">
+                        <label for="luckyNumber">Angka Keberuntungan (1-10)</label>
+                        <input type="number" id="luckyNumber" min="1" max="10"  placeholder="Contoh: 5">
+                    </div>
+                    
+                    <button id="findBtn">TEMUKAN PESONA SAYA</button>
+                </div>
+
+                <div id="resultArea" class="result-box hidden">
+                    <p id="resultIntro"></p>
+                    <h3 id="personaName"></h3>
+                </div>
+            </section>
+
+            <aside class="linktree">
+                <div class="profile">
+                    <img src="source/PP.jpg" alt="Profile" class="avatar">
+                    <h1>ROFID FADHIL</h1>
+                    <p class="tagline">Informatics Student | Universitas Bengkulu</p>
+                </div>
+
+                <nav class="social">
+                    <a href="https://github.com/PIDDYY" class="tombol-social" target="_blank">
+                        <i class="fa-brands fa-github"></i>
+                        GitHub
+                    </a>
+                    <a href="https://www.instagram.com/rofidd_/" class="tombol-social" target="_blank">
+                        <i class="fa-brands fa-instagram"></i>
+                        Instagram
+                    </a>
+                    <a href="https://www.facebook.com/Ropid.Fadhil/" class="tombol-social" target="_blank">
+                        <i class="fa-brands fa-facebook"></i>
+                        Facebook
+                    </a>
+                    <a href="https://x.com/Nerv0ne" class="tombol-social" target="_blank">
+                        <i class="fa-brands fa-x-twitter"></i>
+                        X
+                    </a>
+                </nav>
+            </aside>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
