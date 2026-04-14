@@ -206,6 +206,17 @@ button:hover {
     box-shadow: 0 4px 15px rgba(0,0,0,0.2);
 }
 
+.copyright{
+    position: fixed;
+    bottom: 10px;
+    left: 0;
+    right: 0; /* Menarik paksa ujung kanan ke kanan layar */
+    text-align: center; /* Menengahkan teks di area yang sudah melar */
+    font-size: 0.7rem;
+    color: aliceblue;
+    z-index: 999;
+}
+
 /* Responsivitas */
 @media (max-width: 768px) {
     .container { flex-direction: column; }
